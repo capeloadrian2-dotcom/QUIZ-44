@@ -1,0 +1,243 @@
+<!-- QUIZ UNIDAD 4 — EL LENGUAJE DE LA VÍA | Moodle compatible -->
+<div style="background:#0d2347;border-radius:16px;padding:36px 40px 32px;margin-bottom:20px;position:relative;overflow:hidden;font-family:Arial,sans-serif;">
+  <div style="position:absolute;top:-50px;right:-50px;width:220px;height:220px;border-radius:50%;background:rgba(196,82,0,0.2);pointer-events:none;"></div>
+  <div style="display:inline-block;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:#fff;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:6px 16px;border-radius:100px;margin-bottom:18px;">🎓 Quiz Interactivo — Educación Vial Tipo E</div>
+  <div style="font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#E8903A;margin-bottom:8px;">Unidad 4</div>
+  <div style="font-size:2rem;font-weight:900;color:#ffffff;line-height:1.1;margin-bottom:6px;font-family:Georgia,serif;">El Lenguaje de la Vía</div>
+  <div style="font-size:14px;color:rgba(255,255,255,0.6);margin-bottom:20px;">Señalización vertical, horizontal, luminosa y carga peligrosa</div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;">
+    <span style="background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.88);font-size:12px;padding:5px 14px;border-radius:100px;">🎯 Objetivo: Interpretar y Aplicar</span>
+    <span style="background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.88);font-size:12px;padding:5px 14px;border-radius:100px;">⚡ Dificultad: Intermedia</span>
+    <span style="background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.88);font-size:12px;padding:5px 14px;border-radius:100px;">⏱️ Duración: 20–25 min</span>
+    <span style="background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.18);color:rgba(255,255,255,0.88);font-size:12px;padding:5px 14px;border-radius:100px;">📊 12 preguntas · 120 pts</span>
+  </div>
+</div>
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:14px;padding:16px 24px;margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;font-family:Arial,sans-serif;">
+  <div><div style="font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#888;margin-bottom:4px;">Tu puntaje</div><div style="font-size:28px;font-weight:800;color:#1B3A6B;" id="score">0 / 120 pts</div></div>
+  <div style="text-align:right;"><div style="font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#888;margin-bottom:4px;">Progreso</div><div style="font-size:14px;font-weight:700;color:#C45200;" id="progress">0 de 12 respondidas</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;font-family:Arial,sans-serif;"><div style="background:#1B3A6B;color:#fff;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 16px;border-radius:100px;">🔥 Sección A — Calentamiento</div><div style="flex:1;height:1px;background:#e4eaf2;"></div><span style="font-size:11px;color:#aaa;">Preguntas 1–4 · 10 pts c/u</span></div>
+<div style="background:#FDEBD0;border-left:4px solid #C45200;border-radius:0 12px 12px 0;padding:12px 18px;margin-bottom:20px;font-family:Arial,sans-serif;"><div style="font-size:13px;color:#993C1D;font-style:italic;">🚦 ¡Las señales son el idioma de la carretera. ¡A dominarlas!</div></div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q1">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1B3A6B;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">1</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Verdadero / Falso · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">La señal de PARE permite al conductor avanzar si verifica que no hay vehículos o peatones cercanos, sin necesidad de detenerse completamente.</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q1','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">✅ Verdadero</button>
+    <button onclick="answer('q1','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">❌ Falso</button>
+  </div>
+  <div id="q1-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q2">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1B3A6B;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">2</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Opción Múltiple · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">¿De qué color es el fondo de las señales PREVENTIVAS y qué forma tienen según el manual?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q2','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) Fondo blanco, forma rectangular</button>
+    <button onclick="answer('q2','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) Fondo amarillo, forma de rombo con símbolo negro</button>
+    <button onclick="answer('q2','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) Fondo verde, forma rectangular</button>
+    <button onclick="answer('q2','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) Fondo rojo, forma octagonal</button>
+  </div>
+  <div id="q2-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q3">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1B3A6B;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">3</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Opción Múltiple · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">¿Qué significa una línea continua AMARILLA en la calzada según el manual?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q3','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) Zona de estacionamiento tarifado</button>
+    <button onclick="answer('q3','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) Prohibido adelantar o cruzar — separa flujos opuestos en zonas peligrosas</button>
+    <button onclick="answer('q3','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) Permite adelantar con precaución</button>
+    <button onclick="answer('q3','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) Indica zona escolar próxima</button>
+  </div>
+  <div id="q3-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:20px;font-family:Arial,sans-serif;" id="q4">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1B3A6B;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">4</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Verdadero / Falso · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">Los vehículos que transportan carga peligrosa deben colocar placas rombo solo en la parte posterior del vehículo.</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q4','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">✅ Verdadero</button>
+    <button onclick="answer('q4','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">❌ Falso</button>
+  </div>
+  <div id="q4-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#1A5C38;border-radius:14px;padding:16px 22px;margin-bottom:24px;font-family:Arial,sans-serif;text-align:center;"><div style="font-size:14px;color:#ffffff;font-weight:600;">🌟 ¡Excelente! Ahora profundizamos en semáforos y señalización avanzada.</div></div>
+
+<div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;font-family:Arial,sans-serif;"><div style="background:#C45200;color:#fff;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 16px;border-radius:100px;">🧠 Sección B — Comprensión</div><div style="flex:1;height:1px;background:#e4eaf2;"></div><span style="font-size:11px;color:#aaa;">Preguntas 5–8 · 10 pts c/u</span></div>
+<div style="background:#FDEBD0;border-left:4px solid #C45200;border-radius:0 12px 12px 0;padding:12px 18px;margin-bottom:20px;font-family:Arial,sans-serif;"><div style="font-size:13px;color:#993C1D;font-style:italic;">🔍 Semáforos, líneas y señales especiales. ¡Demuestra tu dominio!</div></div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q5">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#C45200;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">5</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Relación de Columnas · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:6px;line-height:1.5;">Relaciona cada color de señal informativa con su categoría:</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px;">
+    <div style="background:#f7fafd;border-radius:12px;padding:14px;">
+      <div style="font-size:11px;font-weight:700;color:#2E6DA4;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;">Color de fondo</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;border-bottom:1px solid #eef3f8;"><strong>A.</strong> Verde</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;border-bottom:1px solid #eef3f8;"><strong>B.</strong> Azul</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;border-bottom:1px solid #eef3f8;"><strong>C.</strong> Café / Marrón</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;"><strong>D.</strong> Verde limón</div>
+    </div>
+    <div style="background:#f7fafd;border-radius:12px;padding:14px;">
+      <div style="font-size:11px;font-weight:700;color:#C45200;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;">Categoría</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;border-bottom:1px solid #eef3f8;"><strong>1.</strong> Zona escolar</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;border-bottom:1px solid #eef3f8;"><strong>2.</strong> Servicios (gasolinera, hospital)</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;border-bottom:1px solid #eef3f8;"><strong>3.</strong> Turismo y áreas naturales</div>
+      <div style="font-size:13px;color:#3a4a5c;padding:5px 0;"><strong>4.</strong> Destinos, distancias y rutas</div>
+    </div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q5','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A-4, B-2, C-3, D-1</button>
+    <button onclick="answer('q5','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A-2, B-4, C-1, D-3</button>
+    <button onclick="answer('q5','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A-3, B-2, C-4, D-1</button>
+    <button onclick="answer('q5','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A-4, B-1, C-2, D-3</button>
+  </div>
+  <div id="q5-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q6">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#C45200;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">6</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Opción Múltiple · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">¿Qué acción correcta indica el semáforo vehicular en AMARILLO FIJO según el manual?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q6','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) Acelerar para cruzar antes del rojo</button>
+    <button onclick="answer('q6','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) Prepararse para detenerse — si ya cruzó la línea, continuar con precaución</button>
+    <button onclick="answer('q6','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) Mantener la velocidad actual sin cambios</button>
+    <button onclick="answer('q6','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) Detención total obligatoria igual que el rojo</button>
+  </div>
+  <div id="q6-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q7">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#C45200;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">7</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Verdadero / Falso · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">Una línea MIXTA en la calzada permite adelantar cuando la línea CONTINUA está a la izquierda del conductor.</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q7','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">✅ Verdadero</button>
+    <button onclick="answer('q7','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">❌ Falso</button>
+  </div>
+  <div id="q7-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:20px;font-family:Arial,sans-serif;" id="q8">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#C45200;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">8</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Reflexión Rápida · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">¿A qué distancia mínima del peligro deben instalarse las señales PREVENTIVAS verticales según el manual?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q8','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) 30 metros mínimo</button>
+    <button onclick="answer('q8','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) 60 metros mínimo</button>
+    <button onclick="answer('q8','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) 90 metros mínimo, máximo 225 metros</button>
+    <button onclick="answer('q8','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) 150 metros mínimo</button>
+  </div>
+  <div id="q8-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#C45200;border-radius:14px;padding:16px 22px;margin-bottom:24px;font-family:Arial,sans-serif;text-align:center;"><div style="font-size:14px;color:#ffffff;font-weight:600;">🚛 ¡Las señales en situaciones reales! Aquí es donde se demuestra el profesional.</div></div>
+
+<div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;font-family:Arial,sans-serif;"><div style="background:#1A5C38;color:#fff;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 16px;border-radius:100px;">🚦 Sección C — Aplicación Práctica</div><div style="flex:1;height:1px;background:#e4eaf2;"></div><span style="font-size:11px;color:#aaa;">Preguntas 9–11 · 10 pts c/u</span></div>
+<div style="background:#D5F0E0;border-left:4px solid #1A5C38;border-radius:0 12px 12px 0;padding:12px 18px;margin-bottom:20px;font-family:Arial,sans-serif;"><div style="font-size:13px;color:#085041;font-style:italic;">🛣️ Lee la señal, toma la decisión. ¡Así se conduce con profesionalismo!</div></div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q9">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1A5C38;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">9</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Caso Real · 10 pts</div></div>
+  <div style="background:#f7fafd;border-radius:12px;padding:16px;margin-bottom:16px;border-left:4px solid #1A5C38;">
+    <div style="font-size:12px;font-weight:700;color:#1A5C38;margin-bottom:8px;">📍 SITUACIÓN — Vía Manta</div>
+    <div style="font-size:13px;color:#3a4a5c;line-height:1.7;">En 2022, un tracto-camión transportaba combustible sin la señalización reglamentaria de carga peligrosa y volcó en la vía Manta–Montecristi. Los rescatistas tardaron en identificar el tipo de carga, agravando la situación.</div>
+  </div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">¿Qué acción inmediata debe tomar el conductor ante un accidente con carga peligrosa debidamente señalizada?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q9','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) Mover el vehículo lejos de la vía para evitar más accidentes</button>
+    <button onclick="answer('q9','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) Intentar contener el derrame personalmente</button>
+    <button onclick="answer('q9','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) No mover el vehículo, aislar el área y llamar inmediatamente al 911</button>
+    <button onclick="answer('q9','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) Retirar las placas rombo para evitar que causen pánico</button>
+  </div>
+  <div id="q9-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:16px;font-family:Arial,sans-serif;" id="q10">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1A5C38;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">10</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">¿Qué harías si…? · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">Circulando en carretera, ves a 100 metros una señal preventiva de CURVA PELIGROSA. Sin embargo, "conoces bien esa curva" y no ves necesidad de reducir velocidad. ¿Qué dice el manual sobre esta actitud?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q10','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) Es razonable: el conocimiento de la ruta reemplaza la señal en este caso</button>
+    <button onclick="answer('q10','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) Solo debe reducir si hay humedad en la vía</button>
+    <button onclick="answer('q10','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) Es peligroso: la familiaridad genera exceso de confianza. La señal preventiva no es decorativa — es la diferencia entre llegar a tiempo y no llegar</button>
+    <button onclick="answer('q10','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) Solo aplica para conductores novatos, no para Tipo E con experiencia</button>
+  </div>
+  <div id="q10-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#ffffff;border:1.5px solid #e4eaf2;border-radius:16px;padding:24px;margin-bottom:20px;font-family:Arial,sans-serif;" id="q11">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:#1A5C38;color:#fff;font-size:12px;font-weight:700;width:30px;height:30px;border-radius:50%;text-align:center;line-height:30px;flex-shrink:0;">11</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Aplicación · 10 pts</div></div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">Te acerca un vehículo de emergencia con baliza roja/azul y sirena activa mientras circulas en la misma dirección. ¿Cuál es la acción correcta según el Art. 219 del Reglamento citado en el manual?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q11','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) Seguirlo de cerca para aprovechar el espacio que abre</button>
+    <button onclick="answer('q11','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) Conducir hacia el costado derecho lo más posible y detenerse si es necesario hasta que el vehículo de emergencia pase</button>
+    <button onclick="answer('q11','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) Acelerar para despejarse del camino rápidamente</button>
+    <button onclick="answer('q11','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) Cambiar al carril izquierdo para cederle el paso</button>
+  </div>
+  <div id="q11-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div style="background:#534AB7;border-radius:14px;padding:16px 22px;margin-bottom:24px;font-family:Arial,sans-serif;text-align:center;"><div style="font-size:14px;color:#ffffff;font-weight:600;">⭐ ¡El gran desafío final de señalización! Integra todo lo aprendido.</div></div>
+
+<div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;font-family:Arial,sans-serif;"><div style="background:linear-gradient(135deg,#C45200,#1B3A6B);color:#fff;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 16px;border-radius:100px;">🏆 BONUS — Pregunta Desafío</div><div style="flex:1;height:1px;background:#e4eaf2;"></div><span style="font-size:11px;color:#aaa;">Pregunta 12 · 20 pts</span></div>
+
+<div style="background:#ffffff;border:2px solid #1B3A6B;border-radius:16px;padding:24px;margin-bottom:20px;font-family:Arial,sans-serif;" id="q12">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="background:linear-gradient(135deg,#C45200,#1B3A6B);color:#fff;font-size:12px;font-weight:700;width:34px;height:34px;border-radius:50%;text-align:center;line-height:34px;flex-shrink:0;">🏆</div><div style="font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#888;">Integración · 20 pts</div></div>
+  <div style="background:#f0f4ff;border-radius:12px;padding:16px;margin-bottom:16px;border-left:4px solid #1B3A6B;">
+    <div style="font-size:12px;font-weight:700;color:#1B3A6B;margin-bottom:8px;">🚨 ESCENARIO COMPLEJO</div>
+    <div style="font-size:13px;color:#3a4a5c;line-height:1.7;">Conductor Tipo E en carretera: hay una doble línea continua amarilla, una señal preventiva de curva a 150m, y el semáforo de la intersección siguiente está en rojo intermitente. Quiere adelantar al vehículo de adelante antes de la curva.</div>
+  </div>
+  <div style="font-size:15px;font-weight:600;color:#1a2340;margin-bottom:18px;line-height:1.5;">¿Cuántas señales o marcas prohíben o condicionan la maniobra de adelantamiento en este escenario?</div>
+  <div style="display:flex;flex-direction:column;gap:10px;">
+    <button onclick="answer('q12','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">A) Solo una: la doble línea continua</button>
+    <button onclick="answer('q12','correct',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">B) Tres: (1) doble línea continua prohíbe adelantar en ambos sentidos, (2) señal preventiva de curva exige reducir velocidad no adelantar, (3) semáforo rojo intermitente obliga a ceder el paso en la intersección próxima</button>
+    <button onclick="answer('q12','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">C) Dos: solo la línea y la curva importan</button>
+    <button onclick="answer('q12','wrong',this)" style="background:#f7fafd;border:1.5px solid #e4eaf2;border-radius:12px;padding:13px 18px;font-size:14px;color:#3a4a5c;cursor:pointer;text-align:left;font-family:Arial,sans-serif;">D) Ninguna, si hay suficiente visibilidad puede adelantar</button>
+  </div>
+  <div id="q12-fb" style="display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:13px;line-height:1.6;"></div>
+</div>
+
+<div id="result-panel" style="display:none;background:#0d2347;border-radius:16px;padding:32px;margin-top:20px;font-family:Arial,sans-serif;text-align:center;">
+  <div style="font-size:40px;margin-bottom:12px;" id="result-emoji">🏆</div>
+  <div style="font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#E8903A;margin-bottom:8px;">Resultado Final — Unidad 4</div>
+  <div style="font-size:2.2rem;font-weight:900;color:#ffffff;margin-bottom:8px;" id="result-score"></div>
+  <div style="font-size:15px;color:rgba(255,255,255,0.7);margin-bottom:20px;" id="result-msg"></div>
+  <div style="background:rgba(255,255,255,0.08);border-radius:12px;padding:16px;display:inline-block;"><div style="font-size:13px;color:rgba(255,255,255,0.6);">Sindicato de Choferes Profesionales de Manabí · Educación Vial 2025</div></div>
+</div>
+
+<script>
+var scores={},totalQ=12,fb={
+  q1:{correct:'✅ ¡Correcto! FALSO. La señal de PARE exige DETENCIÓN TOTAL obligatoria, independientemente de si hay tráfico. No se puede "reducir velocidad y pasar".',wrong:'❌ Es FALSO. PARE significa detención total y completa, siempre. No importa si hay tráfico o no.'},
+  q2:{correct:'✅ ¡Exacto! Las señales preventivas tienen fondo amarillo, forma de rombo y símbolo negro. Se ubican entre 90 y 225 metros antes del peligro.',wrong:'❌ Las señales preventivas son: fondo AMARILLO + forma de ROMBO + símbolo negro. El octágono rojo es solo para PARE.'},
+  q3:{correct:'✅ ¡Muy bien! La línea continua amarilla prohíbe cruzar o adelantar. Separa flujos opuestos y se usa en curvas y zonas peligrosas.',wrong:'❌ La línea continua amarilla PROHÍBE cruzar o adelantar. Separa tráfico en sentidos opuestos. La línea azul es la de estacionamiento tarifado.'},
+  q4:{correct:'✅ ¡Correcto! FALSO. Las placas rombo deben colocarse en tres puntos: parte ANTERIOR, POSTERIOR y LATERAL del vehículo.',wrong:'❌ Es FALSO. Las placas rombo deben colocarse en la parte anterior, posterior Y lateral del vehículo de carga peligrosa.'},
+  q5:{correct:'✅ ¡Perfecto! Verde=destinos y rutas (4), Azul=servicios (2), Café=turismo y naturaleza (3), Verde limón=zona escolar (1).',wrong:'❌ La relación correcta: Verde → destinos y rutas (4), Azul → servicios como hospitales y gasolineras (2), Café → turismo y áreas naturales (3), Verde limón → zona escolar (1).'},
+  q6:{correct:'✅ ¡Correcto! El amarillo fijo significa prepararse para detenerse. Si ya cruzó la línea de parada, puede continuar con precaución, pero NO es señal de acelerar.',wrong:'❌ Amarillo fijo = prepararse para detenerse. Si ya pasó la línea puede continuar con precaución. NO es señal de acelerar para cruzar antes del rojo.'},
+  q7:{correct:'✅ ¡Correcto! FALSO. En línea MIXTA, el conductor puede adelantar solo cuando tiene la línea DISCONTINUA a su izquierda, NO la continua.',wrong:'❌ Es FALSO. En línea mixta, el adelantamiento está permitido cuando la línea DISCONTINUA está a tu izquierda. La continua a la izquierda PROHÍBE adelantar.'},
+  q8:{correct:'✅ ¡Exacto! Las señales preventivas se instalan entre 90 metros mínimo y 225 metros máximo antes del peligro, para garantizar tiempo de reacción.',wrong:'❌ La distancia correcta es mínimo 90 metros y máximo 225 metros antes del peligro. Esto garantiza que el conductor tenga tiempo suficiente para reaccionar.'},
+  q9:{correct:'✅ ¡Muy bien! Ante un accidente con carga peligrosa: NO mover el vehículo, aislar el área y llamar al 911. La señalización rombo facilita la respuesta de emergencia.',wrong:'❌ La acción correcta es: no mover el vehículo, aislar el área y llamar al 911. Mover el vehículo o intentar contener el derrame puede ser fatal.'},
+  q10:{correct:'✅ ¡Excelente! El manual es claro: la familiaridad genera exceso de confianza. La señal preventiva siempre debe respetarse. Puede haber un vehículo averiado al otro lado de la curva.',wrong:'❌ La familiaridad con una ruta puede generar exceso de confianza y descuido. El manual indica que la señal preventiva no es decorativa. Siempre debe respetarse.'},
+  q11:{correct:'✅ ¡Correcto! Art. 219: ir al costado derecho lo más posible y detenerse si es necesario. NUNCA seguirlo ni ir al carril izquierdo.',wrong:'❌ Según el Art. 219, debe conducir al costado DERECHO y detenerse si es necesario. Nunca seguir al vehículo de emergencia ni ir al carril izquierdo.'},
+  q12:{correct:'✅ ¡DESAFÍO SUPERADO! Tres elementos prohíben o condicionan: doble línea continua (adelantar prohibido), señal preventiva de curva (reducir velocidad) y semáforo rojo intermitente (ceder el paso). Adelantar en este contexto es una infracción grave.',wrong:'❌ Son TRES: (1) doble línea continua prohíbe adelantar, (2) señal preventiva de curva exige precaución y reducción de velocidad, (3) semáforo rojo intermitente obliga a ceder el paso en la intersección próxima.'}
+};
+function answer(qId,result,btn){
+  if(scores[qId]!==undefined)return;
+  var ok=result==='correct',pts=qId==='q12'?20:10;
+  scores[qId]=ok?pts:0;
+  var card=document.getElementById(qId);
+  card.querySelectorAll('button').forEach(function(b){b.disabled=true;b.style.cursor='default';b.style.opacity='0.6';});
+  btn.style.opacity='1';btn.style.background=ok?'#D5F0E0':'#FCEBEB';btn.style.borderColor=ok?'#1A5C38':'#A32D2D';btn.style.color=ok?'#085041':'#791F1F';
+  var f=document.getElementById(qId+'-fb');f.style.display='block';f.style.background=ok?'#D5F0E0':'#FCEBEB';f.style.border='1px solid '+(ok?'#5DCAA5':'#F09595');f.style.color=ok?'#085041':'#791F1F';f.innerHTML=fb[qId][ok?'correct':'wrong'];
+  var tot=0,ans=0;for(var k in scores){tot+=scores[k];ans++;}
+  document.getElementById('score').innerText=tot+' / 120 pts';document.getElementById('progress').innerText=ans+' de 12 respondidas';
+  if(ans===totalQ){
+    var pct=Math.round((tot/120)*100),panel=document.getElementById('result-panel');panel.style.display='block';
+    document.getElementById('result-score').innerText=tot+' / 120 pts ('+pct+'%)';
+    var e,m;
+    if(pct>=90){e='🏆';m='¡Sobresaliente! Lees las señales como un libro abierto. La vía no tiene secretos para ti.';}
+    else if(pct>=75){e='⭐';m='¡Muy bien! Dominas la señalización. Practica las líneas horizontales y los semáforos para alcanzar la perfección.';}
+    else if(pct>=60){e='👍';m='Buen trabajo. Refuerza la clasificación de señales verticales y el significado de las líneas en la calzada.';}
+    else{e='📚';m='Repasa la Unidad 4. Las señales son el lenguaje de la vía: dominarlas puede salvar tu vida y la de los demás.';}
+    document.getElementById('result-emoji').innerText=e;document.getElementById('result-msg').innerText=m;panel.scrollIntoView({behavior:'smooth'});
+  }
+}
+</script>
